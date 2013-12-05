@@ -1,3 +1,10 @@
+
+_http://j.mp/docpad-github_
+
+
+***
+
+
 ###### Install and test out [ghpages DocPad plugin].(https://github.com/docpad/docpad-plugin-ghpages#github-pages-deployer-plugin-for-docpad).
 
 ### Find the page you want to edit and click the "Edit" button, as seen below.
