@@ -1,4 +1,3 @@
-
 _http://j.mp/docpad-github_
 
 
@@ -20,3 +19,5 @@ _http://j.mp/docpad-github_
 
 ### Test out your changes
 ![screen shot of SunStarIT.com](https://googledrive.com/host/0B9LVk4xbDIJTRUpURUs0WVZUVk0/Contact.png)
+
+Article by [Mass Distribution Media](http://massdistributionmedia.com/).
