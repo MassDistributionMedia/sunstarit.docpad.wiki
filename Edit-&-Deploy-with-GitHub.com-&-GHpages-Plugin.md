@@ -6,6 +6,8 @@ _http://j.mp/docpad-github_
 
 ###### Install and test out [ghpages DocPad plugin].(https://github.com/docpad/docpad-plugin-ghpages#github-pages-deployer-plugin-for-docpad).
 
+###### Setup git locally for your project by following this gist: https://gist.github.com/mikeumus/9928101
+
 ### Find the page you want to edit and click the "Edit" button, as seen below.
 ![GitHub Edit button](https://googledrive.com/host/0B9LVk4xbDIJTRUpURUs0WVZUVk0/edit-docpad-github_00.png)
 
